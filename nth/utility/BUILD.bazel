@@ -99,9 +99,6 @@ cc_test(
 cc_library(
     name = "required",
     hdrs = ["required.h"],
-    deps = [
-        "//nth/meta:type",
-    ],
 )
 
 cc_test(
