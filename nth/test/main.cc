@@ -39,7 +39,6 @@ struct contract_violation_holder {
  private:
   mutable absl::Mutex mutex_;
   std::vector<nth::contract_violation> results_;
-  int32_t success_count_ = 0;
   int32_t failure_count_ = 0;
 };
 

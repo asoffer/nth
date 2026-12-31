@@ -57,7 +57,7 @@ struct S {
 NTH_TEST("buffer/access") {
   nth::buffer<sizeof(S), alignof(S)> buffer(nth::buffer_construct<S>, 17);
   NTH_EXPECT(buffer.as<S>().n == 17);
-  std::exchange(buffer.as<S>().n, 100);
+  buffer.as<S>().n = 100;
   NTH_EXPECT(buffer.as<S>().n == 100);
   buffer.destroy<S>();
 }
